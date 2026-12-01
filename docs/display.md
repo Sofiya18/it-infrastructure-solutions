@@ -1,0 +1,2 @@
+# No display
+Check monitor power, input and cable. Consult vendor POST codes. Disconnect power and use ESD precautions before reseating components. Test known-good compatible parts and document results.
