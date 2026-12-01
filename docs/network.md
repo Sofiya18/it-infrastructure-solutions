@@ -1,0 +1,2 @@
+# Network troubleshooting
+Establish scope. Check physical link and adapter. Inspect IP, gateway and DNS. Test gateway reachability and DNS resolution. Record evidence, apply one authorized change at a time, retest and escalate if unresolved.
